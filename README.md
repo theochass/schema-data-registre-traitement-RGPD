@@ -7,6 +7,7 @@ Spécification tabulaire ([Table Schema](https://specs.frictionlessdata.io/table
 - Exemple valide : [`exemple-valide.csv`](exemple-valide.csv) (20 activités reprises du registre publié par la CNIL, version de mai 2026, sur 5 domaines)
 - Exemple fictif : [`exemple-fictif.csv`](exemple-fictif.csv) (16 activités d'une communauté d'agglomération et d'un CIAS imaginaires, séparateur `;`) : il illustre tout ce que le registre de la CNIL ne contient pas (responsable conjoint, sous-traitant avec une ligne par client, représentant dans l'Union, AIPD, activité supprimée, plusieurs organismes dans un même fichier) et utilise toutes les valeurs des listes fermées
 - Exemple invalide : [`exemple-invalide.csv`](exemple-invalide.csv) (une erreur volontaire par type de contrôle, pour tester les validateurs)
+- Registre complet de la CNIL : [`analyses/registre-cnil-complet/`](analyses/registre-cnil-complet/) (les 57 activités du registre publié par la CNIL au format du schéma : 20 saisies à la main, 37 extraites automatiquement du PDF, avec la méthode et sa fiabilité)
 - Analyse : [`analyses/transposition/`](analyses/transposition/) (transposition dans le schéma de trois registres publiés sur data.gouv.fr par la Ville de La Rochelle, la Région Île-de-France et la Mairie de Toulouse : ce qui passe, ce qui manque, ce qui ne rentre pas, et les pistes pour le schéma)
 - Modèle Grist : [`modele-grist/registre-traitements.grist`](modele-grist/registre-traitements.grist) (registre interne conforme, qui produit le fichier publiable sans ressaisie)
 - Version : 0.1.0, statut : **proposition**, ouverte à la discussion
@@ -16,7 +17,7 @@ Spécification tabulaire ([Table Schema](https://specs.frictionlessdata.io/table
 
 ### Une obligation universelle, des publications hétérogènes
 
-Tout organisme traitant des données personnelles tient un registre (article 30 du RGPD). Plusieurs organismes publics le publient déjà, chacun dans son format : la CNIL (PDF de fiches, 56 activités), la Région Occitanie (export tabulaire de son portail open data, limité aux traitements au service du public), le secrétariat général du ministère de l'Écologie (PDF), des communes et EPCI. Ces publications ne sont ni comparables ni agrégeables.
+Tout organisme traitant des données personnelles tient un registre (article 30 du RGPD). Plusieurs organismes publics le publient déjà, chacun dans son format : la CNIL (PDF de fiches, 57 activités), la Région Occitanie (export tabulaire de son portail open data, limité aux traitements au service du public), le secrétariat général du ministère de l'Écologie (PDF), des communes et EPCI. Ces publications ne sont ni comparables ni agrégeables.
 
 Un schéma commun permet :
 

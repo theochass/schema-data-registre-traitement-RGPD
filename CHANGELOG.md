@@ -1,5 +1,10 @@
 # Changelog
 
+## Non publié
+
+- Registre complet de la CNIL au format du schéma (`analyses/registre-cnil-complet/`) : 57 activités, dont 37 extraites automatiquement du PDF, contrôlé par l'intégration continue.
+- README : le registre de la CNIL compte 57 activités, et non 56.
+
 ## 0.1.0 (2026-12-16)
 
 Première proposition. 35 champs, dont 12 obligatoires.

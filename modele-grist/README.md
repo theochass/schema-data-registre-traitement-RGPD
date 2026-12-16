@@ -111,9 +111,7 @@ Sur une instance de Grist qui n'a pas accès à ce widget, ces quatre panneaux r
 - **fiche :** celle de l'activité 1.1 reprend la ligne correspondante ;
 - **export :** les colonnes du tableau « Fichier open data » suivent l'ordre du schéma.
 
-**Recalcul hors Grist.** Les formules du tableau d'export ont aussi été recalculées hors Grist. Le résultat est identique à `exemple-valide.csv` : 700 cellules sur 700.
-
-**Pas encore vérifié.** Aucun CSV téléchargé depuis Grist n'a encore été comparé cellule par cellule.
+**Fichier téléchargé.** Le CSV téléchargé depuis la page « 📤 Export open data » est identique à `exemple-valide.csv` : même en-tête de 35 colonnes, 20 lignes dans le même ordre, 700 cellules sur 700. Il passe `frictionless` et `validate.py` sans erreur ni avertissement. Il est en UTF-8, sans BOM, séparé par des virgules.
 
 ## À corriger dans une prochaine version du modèle
 

@@ -14,3 +14,5 @@ Première proposition. 35 champs, dont 12 obligatoires.
 - Exemple invalide `exemple-invalide.csv` (une erreur par type de contrôle) et intégration continue GitHub Actions.
 - Modèle Grist conforme (`modele-grist/registre-traitements.grist`), avec les 20 activités de l'exemple.
 - `validate.py` signale explicitement quand le contrôle Table Schema n'a pas pu être fait.
+- `validate.py` lit correctement les cellules contenant des guillemets doublés (seul le séparateur est deviné).
+- Analyse de la transposition dans le schéma de trois registres publiés sur data.gouv.fr (`analyses/transposition/`).

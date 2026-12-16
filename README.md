@@ -7,6 +7,7 @@ Spécification tabulaire ([Table Schema](https://specs.frictionlessdata.io/table
 - Exemple valide : [`exemple-valide.csv`](exemple-valide.csv) (20 activités reprises du registre publié par la CNIL, version de mai 2026, sur 5 domaines)
 - Exemple fictif : [`exemple-fictif.csv`](exemple-fictif.csv) (16 activités d'une communauté d'agglomération et d'un CIAS imaginaires, séparateur `;`) : il illustre tout ce que le registre de la CNIL ne contient pas (responsable conjoint, sous-traitant avec une ligne par client, représentant dans l'Union, AIPD, activité supprimée, plusieurs organismes dans un même fichier) et utilise toutes les valeurs des listes fermées
 - Exemple invalide : [`exemple-invalide.csv`](exemple-invalide.csv) (une erreur volontaire par type de contrôle, pour tester les validateurs)
+- Analyse : [`analyses/transposition/`](analyses/transposition/) (transposition dans le schéma de trois registres publiés sur data.gouv.fr par la Ville de La Rochelle, la Région Île-de-France et la Mairie de Toulouse : ce qui passe, ce qui manque, ce qui ne rentre pas, et les pistes pour le schéma)
 - Modèle Grist : [`modele-grist/registre-traitements.grist`](modele-grist/registre-traitements.grist) (registre interne conforme, qui produit le fichier publiable sans ressaisie)
 - Version : 0.1.0, statut : **proposition**, ouverte à la discussion
 - Contact : par [*issue*](https://github.com/theochass/schema-data-registre-traitement-RGPD/issues) sur ce dépôt

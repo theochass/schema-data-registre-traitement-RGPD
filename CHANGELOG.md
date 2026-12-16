@@ -4,6 +4,7 @@
 
 - Registre complet de la CNIL au format du schéma (`analyses/registre-cnil-complet/`) : 57 activités, dont 37 extraites automatiquement du PDF, contrôlé par l'intégration continue.
 - README : le registre de la CNIL compte 57 activités, et non 56.
+- Documentation du modèle Grist (`modele-grist/README.md`), avec trois captures d'écran prises après import dans Grist.
 
 ## 0.1.0 (2026-12-16)
 

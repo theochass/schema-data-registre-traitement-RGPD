@@ -9,7 +9,7 @@ Spécification tabulaire ([Table Schema](https://specs.frictionlessdata.io/table
 - Exemple invalide : [`exemple-invalide.csv`](exemple-invalide.csv) (une erreur volontaire par type de contrôle, pour tester les validateurs)
 - Registre complet de la CNIL : [`analyses/registre-cnil-complet/`](analyses/registre-cnil-complet/) (les 57 activités du registre publié par la CNIL au format du schéma : 20 saisies à la main, 37 extraites automatiquement du PDF, avec la méthode et sa fiabilité)
 - Analyse : [`analyses/transposition/`](analyses/transposition/) (transposition dans le schéma de trois registres publiés sur data.gouv.fr par la Ville de La Rochelle, la Région Île-de-France et la Mairie de Toulouse : ce qui passe, ce qui manque, ce qui ne rentre pas, et les pistes pour le schéma)
-- Modèle Grist : [`modele-grist/registre-traitements.grist`](modele-grist/registre-traitements.grist) (registre interne conforme, qui produit le fichier publiable sans ressaisie)
+- Modèle Grist : [`modele-grist/registre-traitements.grist`](modele-grist/registre-traitements.grist) (registre interne conforme, qui produit le fichier publiable sans ressaisie ; [documentation et captures d'écran](modele-grist/README.md))
 - Version : 0.1.0, statut : **proposition**, ouverte à la discussion
 - Contact : par [*issue*](https://github.com/theochass/schema-data-registre-traitement-RGPD/issues) sur ce dépôt
 
@@ -149,7 +149,7 @@ Le schéma est conçu comme **la vue publique d'un registre interne plus riche**
 2. ajouter une colonne interne `publiable` (oui / non / allégé) ;
 3. exporter les lignes `publiable = oui` avec les seules colonnes du schéma.
 
-Un modèle Grist conforme est fourni dans [`modele-grist/`](modele-grist/). Il tient le registre interne (colonnes de gestion, contrôles R1 à R5 et A1 à A3, revue périodique, droits par profil) et contient un tableau dont les 35 colonnes portent les noms des champs du schéma : son téléchargement en CSV donne directement le fichier publiable. Il est livré avec les 20 activités de l'exemple.
+Un modèle Grist conforme est fourni dans [`modele-grist/`](modele-grist/). Il tient le registre interne (colonnes de gestion, contrôles R1 à R5 et A1 à A3, revue périodique, droits par profil) et contient un tableau dont les 35 colonnes portent les noms des champs du schéma : son téléchargement en CSV donne directement le fichier publiable. Il est livré avec les 20 activités de l'exemple. Sa documentation, avec des captures d'écran prises dans Grist, est dans [`modele-grist/README.md`](modele-grist/README.md).
 
 ## 6. Valider un fichier
 

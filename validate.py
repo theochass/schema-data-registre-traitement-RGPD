@@ -31,11 +31,13 @@ def charger(chemin: Path):
     with chemin.open(encoding="utf-8", newline="") as f:
         extrait = f.read(4096)
         f.seek(0)
+        # Seul le séparateur est deviné : les guillemets suivent la règle CSV standard
+        # (guillemet doublé dans une cellule), que le Sniffer peut mal deviner.
         try:
-            dialecte = csv.Sniffer().sniff(extrait, delimiters=",;")
+            separateur = csv.Sniffer().sniff(extrait, delimiters=",;").delimiter
         except csv.Error:
-            dialecte = csv.excel
-        return list(csv.DictReader(f, dialect=dialecte))
+            separateur = ","
+        return list(csv.DictReader(f, delimiter=separateur))
 
 
 def vide(v) -> bool:

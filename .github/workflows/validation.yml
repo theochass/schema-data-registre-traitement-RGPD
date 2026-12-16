@@ -1,0 +1,26 @@
+name: Validation du schéma
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  validation:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Installer frictionless
+        run: pip install frictionless
+      - name: Le schéma respecte la spécification Table Schema
+        run: frictionless validate --type schema schema.json
+      - name: L'exemple valide passe tous les contrôles
+        run: python3 validate.py exemple-valide.csv --schema schema.json
+      - name: L'exemple invalide est rejeté
+        run: |
+          if python3 validate.py exemple-invalide.csv --schema schema.json; then
+            echo "exemple-invalide.csv aurait dû être rejeté"
+            exit 1
+          fi

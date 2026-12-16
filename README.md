@@ -5,6 +5,7 @@ Spécification tabulaire ([Table Schema](https://specs.frictionlessdata.io/table
 - Schéma : [`schema.json`](schema.json)
 - Script de contrôle : [`validate.py`](validate.py) (Table Schema + règles conditionnelles)
 - Exemple valide : [`exemple-valide.csv`](exemple-valide.csv) (20 activités reprises du registre publié par la CNIL, version de mai 2026, sur 5 domaines)
+- Exemple fictif : [`exemple-fictif.csv`](exemple-fictif.csv) (16 activités d'une communauté d'agglomération et d'un CIAS imaginaires, séparateur `;`) : il illustre tout ce que le registre de la CNIL ne contient pas (responsable conjoint, sous-traitant avec une ligne par client, représentant dans l'Union, AIPD, activité supprimée, plusieurs organismes dans un même fichier) et utilise toutes les valeurs des listes fermées
 - Exemple invalide : [`exemple-invalide.csv`](exemple-invalide.csv) (une erreur volontaire par type de contrôle, pour tester les validateurs)
 - Modèle Grist : [`modele-grist/registre-traitements.grist`](modele-grist/registre-traitements.grist) (registre interne conforme, qui produit le fichier publiable sans ressaisie)
 - Version : 0.1.0, statut : **proposition**, ouverte à la discussion
@@ -162,7 +163,7 @@ Une fois le schéma référencé sur [schema.data.gouv.fr](https://schema.data.g
 
 Sans frictionless, `validate.py` ne fait que le contrôle des règles et l'indique (« Table Schema : non vérifié »).
 
-Le dépôt contient une intégration continue ([`.github/workflows/validation.yml`](.github/workflows/validation.yml)) : à chaque modification, elle valide le schéma (`frictionless validate --type schema schema.json`), vérifie que `exemple-valide.csv` passe et que `exemple-invalide.csv` est rejeté.
+Le dépôt contient une intégration continue ([`.github/workflows/validation.yml`](.github/workflows/validation.yml)) : à chaque modification, elle valide le schéma (`frictionless validate --type schema schema.json`), vérifie que `exemple-valide.csv` et `exemple-fictif.csv` passent et que `exemple-invalide.csv` est rejeté.
 
 Erreurs volontaires de `exemple-invalide.csv` : finalités vides (champ obligatoire), qualité hors liste, date de mise à jour au format JJ/MM/AAAA, base légale qui ne respecte pas le motif, transfert déclaré sans précision (règle R1), identifiant en double (clé primaire).
 

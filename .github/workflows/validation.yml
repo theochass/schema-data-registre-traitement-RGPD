@@ -18,6 +18,8 @@ jobs:
         run: frictionless validate --type schema schema.json
       - name: L'exemple valide passe tous les contrôles
         run: python3 validate.py exemple-valide.csv --schema schema.json
+      - name: L'exemple fictif passe tous les contrôles
+        run: python3 validate.py exemple-fictif.csv --schema schema.json
       - name: L'exemple invalide est rejeté
         run: |
           if python3 validate.py exemple-invalide.csv --schema schema.json; then

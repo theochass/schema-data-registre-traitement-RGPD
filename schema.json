@@ -29,6 +29,11 @@
       "path": "https://raw.githubusercontent.com/theochass/schema-data-registre-traitement-RGPD/v0.1.0/exemple-valide.csv"
     },
     {
+      "title": "Fichier d'exemple fictif (organisme imaginaire, cas absents du registre de la CNIL)",
+      "name": "exemple-fictif",
+      "path": "https://raw.githubusercontent.com/theochass/schema-data-registre-traitement-RGPD/v0.1.0/exemple-fictif.csv"
+    },
+    {
       "title": "Fichier d'exemple invalide (une erreur par type de contrôle)",
       "name": "exemple-invalide",
       "path": "https://raw.githubusercontent.com/theochass/schema-data-registre-traitement-RGPD/v0.1.0/exemple-invalide.csv"

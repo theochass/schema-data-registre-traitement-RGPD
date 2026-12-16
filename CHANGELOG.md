@@ -10,6 +10,7 @@ Première proposition. 35 champs, dont 12 obligatoires.
 - Règle « une ligne par responsable de traitement client » pour les lignes de sous-traitant.
 - Script `validate.py` pour les règles conditionnelles non exprimables en Table Schema.
 - Exemple de 20 activités issues du registre de la CNIL.
+- Exemple fictif `exemple-fictif.csv` (organisme imaginaire, 16 activités) couvrant les cas absents du registre de la CNIL et toutes les valeurs des listes fermées.
 - Exemple invalide `exemple-invalide.csv` (une erreur par type de contrôle) et intégration continue GitHub Actions.
 - Modèle Grist conforme (`modele-grist/registre-traitements.grist`), avec les 20 activités de l'exemple.
 - `validate.py` signale explicitement quand le contrôle Table Schema n'a pas pu être fait.
